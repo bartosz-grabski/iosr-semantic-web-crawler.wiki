@@ -1,4 +1,5 @@
-### 21 March 2015 ###
+
+21 March 2015
 
 Development team have agreed upon the architecture and divided responsibilities regarding technologies research:
 
@@ -7,3 +8,5 @@ Development team have agreed upon the architecture and divided responsibilities 
 * Research of semantic analysis frameworks - Bartosz Grabski
 * Research of crawler frameworks - Robert Skibiński
 
+
+***
