@@ -5,4 +5,4 @@
 
 ## Databases ##
 
-[Database technologies comparison](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
+* [Database technologies comparison](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
