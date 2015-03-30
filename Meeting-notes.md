@@ -1,4 +1,5 @@
 **24 March 2015**
+
 On a meeting with client we presented chosen crawling technology: Scrapy. There has been made a request for performing a live tests of Scrapy as a crawler on two shared virtual machines and to prepare a presentation with their results. 
 We agreeded on core functionality of project: we should perform parsing and storing results while crawling, not on database results - to minimize amount of data stored.
 Our idea about using self-learning component to perform/help with semantic analysis turned out to be good - but we should focus on core functionality for now and maybe contact dr Korzycki about it - he can help.
