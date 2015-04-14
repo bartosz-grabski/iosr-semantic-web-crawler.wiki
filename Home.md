@@ -6,7 +6,7 @@ Welcome to the iosr-semantic-web-crawler wiki!
 
 # Flow diagram #
 
-[[images/Flow.png]]
+[[images/Flow.PNG]]
 
 ## Abstract ##
 
