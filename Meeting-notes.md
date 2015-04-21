@@ -1,4 +1,4 @@
-** 14 April 2015**
+**14 April 2015**
 
 - Fill in meeting notes from 31 March
 - Correct the images
