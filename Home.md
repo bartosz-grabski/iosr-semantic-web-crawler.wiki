@@ -13,11 +13,12 @@ System should use existing tools and links them together to achieve most from th
 
 ## Use cases ##
 
+[[images/IOSR_use_cases.png]]
 # Architecture #
 
-[[images/architecture.png]]
+[[images/IOSR_architecture.png]]
 
 # Flow diagram #
 
-[[images/Flow.PNG]]
+[[images/IOSR_flow.png]]
 
