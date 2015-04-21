@@ -1,3 +1,18 @@
+** 14 April 2015**
+
+- Fill in meeting notes from 31 March
+- Correct the images
+- Uses cases and functional requirements
+- OpenNLP CRUD, web client server functioning
+
+**31 March 2015**
+ 
+ - Description of technologies on GitHub
+ - Front-end server's repository integrated with CI server
+ - Semantic analyzer (OpenNLP)
+ - Folder structure on GitHub
+ - Add data elements flow between components on architecture diagram,
+
 **24 March 2015**
 
 On a meeting with client we presented chosen crawling technology: Scrapy. There has been made a request for performing a live tests of Scrapy as a crawler on two shared virtual machines and to prepare a presentation with their results. 
