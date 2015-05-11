@@ -25,7 +25,10 @@ We'll need to:
 
 Resources:
 * Users
-* Queries
+* Queries  
+status  
+results  
+informations
 
 API:
 * GET /users  
@@ -36,8 +39,16 @@ Returns users object details in json.
 Returns all existing queries from databse
 * GET /queries/{user_id}[?status={running|finished|interrupted}  
 Returns queries for given user id with optional filtering for its' state
+* GET /queries/{query_id}/result  
+Returns status and result of a query in form of json containing fields:  
+status: running|stopped|interrupted  
+results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
+* GET /queries/{query_id}/status
+* GET /queries/{query_id}/details
+* GET /queries/{query_id}
 * PUT /queries/{user_id}  
 Accepts json with fields:  
 query_content - exact query string given by user  
 bag_o_things - hiper magical content after being processed by OpenNLP pixies, ready to stuff in spiders filthy mouths.  
-urls_range - range of urls to be processed by spiders. In form of dictionary {url: [crawl_deep=?, other kwargs]}  
+urls_range - range of urls to be processed by spiders. In form of dictionary {url: [crawl_deep=?, other kwargs]}
+* 
