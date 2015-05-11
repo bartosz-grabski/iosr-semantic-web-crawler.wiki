@@ -54,4 +54,4 @@ urls_range - range of urls to be processed by spiders. In form of dictionary {ur
 crawling_interval - sets minimal interval between scanning through all urls once more(equal to run whole scrapy job once more?)  
 accuracy_cap - sets minimal accuracy to be met to qualify website to be stored in database. 
 * POST /queries/{query_id}  
-Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results.
+Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results. All in json. Should not be cared about for now.
