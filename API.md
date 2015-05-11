@@ -1,9 +1,11 @@
 We're using snake_case in methods naming.
 We're not supporting partial context return, always returning full json object representation. 
 
-Pagination: Supported by default. Parameters: since_id, count. Returning fields: 
-status: 200/206(partial content), 
-content-range: ${since_id}-${achieved_id}/${all_objects_available}.
+Pagination: Supported by default.  
+Parameters: since_id, count.  
+Returning fields: 
+* status: 200/206(partial content), 
+* content-range: ${since_id}-${achieved_id}/${all_objects_available}.
 
 We samehow have to manage crossdomain request passing, using some third party authentication service to provide user authentication between entities. @JSONP?
 
@@ -24,4 +26,18 @@ We'll need to:
 Resources:
 * Users
 * Queries
-* 
+
+API:
+* GET /users  
+Returns all users existing in database.
+* GET /users/{user_id}  
+Returns users object details in json.
+* GET /queries  
+Returns all existing queries from databse
+* GET /queries/{user_id}[?status={running|finished|interrupted}  
+Returns queries for given user id with optional filtering for its' state
+* PUT /queries/{user_id}  
+Accepts json with fields:  
+query_content - exact query string given by user  
+bag_o_things - hiper magical content after being processed by OpenNLP pixies, ready to stuff in spiders filthy mouths.  
+urls_range - range of urls to be processed by spiders. In form of dictionary {url: [crawl_deep=?, other kwargs]}  
