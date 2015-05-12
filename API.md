@@ -36,10 +36,14 @@ Returns all users existing in database.
 * GET /users/{user_id}  
 Returns users object details in json.
 * GET /queries  
-Returns all existing queries from databse
-query_content : content posted by user
-processed_query : if already processed by openNLP, then this field contained processed contents
-status : running|finished|interrupted
+
+Returns all existing queries from database in as a JSON array of objects. Returned objects contain:
+
+    query_id: id of the query
+    query_content : content posted by user
+    processed_query : if already processed by openNLP, then this field contained processed contents
+    status : running|finished|interrupted
+
 * GET /queries/{user_id}[?status={running|finished|interrupted}  
 Returns queries for given user id with optional filtering for its' state
 * GET /queries/{query_id}/result  
