@@ -48,9 +48,7 @@ results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in 
 * GET /queries/{query_id}
 * PUT /queries/{user_id}  
 Accepts json with fields:  
-query_content - exact query string given by user  
-bag_o_things - hiper magical content after being processed by OpenNLP pixies, ready to stuff in spiders filthy mouths.  
-urls_range - range of urls to be processed by spiders. In form of dictionary {url: [crawl_deep=integer, other kwargs]}  
+query_content - exact query string given by user   
 crawling_interval - sets minimal interval between scanning through all urls once more(equal to run whole scrapy job once more?)  
 accuracy_cap - sets minimal accuracy to be met to qualify website to be stored in database. 
 * POST /queries/{query_id}  
