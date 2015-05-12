@@ -63,7 +63,7 @@ Accepts json with fields:
 
 Returns json:
 
-   query_id : newly submitted query's id
+    query_id : newly submitted query's id
 
 * POST /queries/{query_id}  
 Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results. All in json. Should not be cared about for now.
