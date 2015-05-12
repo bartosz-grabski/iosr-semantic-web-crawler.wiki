@@ -53,13 +53,17 @@ results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in 
 * GET /queries/{query_id}/status
 * GET /queries/{query_id}/details
 * GET /queries/{query_id}
-* PUT /queries/{user_id}  
-Accepts json with fields:  
+* PUT /queries/{user_id}
+  
+Accepts json with fields:
+
     query_content - exact query string given by user   
     crawling_interval - sets minimal interval between scanning through all urls once more(equal to running whole scrapy job once more?)  
     accuracy_cap - sets minimal accuracy to be met to qualify website to be stored in database.
 
 Returns json:
+
    query_id : newly submitted query's id
+
 * POST /queries/{query_id}  
 Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results. All in json. Should not be cared about for now.
