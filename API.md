@@ -53,7 +53,7 @@ Returns status and result of a query in form of json containing fields:
     status: running|stopped|interrupted  
     results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
 
-* PUT /queries
+* POST /queries
   
 Accepts json with fields:
 
@@ -66,5 +66,5 @@ Returns json:
 
     query_id : newly submitted query's id
 
-* POST /queries/{query_id}  
+* PUT /queries/{query_id}  
 Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results. All in json. Should not be cared about for now.
