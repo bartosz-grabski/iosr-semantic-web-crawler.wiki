@@ -32,7 +32,6 @@ informations
 
 Crawler API:
 
-
 * GET /queries  
 
 Returns all existing queries from database in as a JSON array of objects. Returned objects contain:
@@ -41,6 +40,7 @@ Returns all existing queries from database in as a JSON array of objects. Return
     query_content : content posted by user
     processed_query : if already processed by openNLP, then this field contained processed contents
     status : running|finished|interrupted
+
 
 * GET /queries/{user_id}[?status={running|finished|interrupted}  
 Returns queries for given user id with optional filtering for its' state
