@@ -50,8 +50,8 @@ Returns queries for given user id with optional filtering for its' state
 
 Returns status and result of a query in form of json containing fields:  
 
-status: running|stopped|interrupted  
-results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
+    status: running|stopped|interrupted  
+    results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
 
 * PUT /queries/{user_id}
   
