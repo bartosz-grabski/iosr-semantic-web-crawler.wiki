@@ -23,12 +23,9 @@ We'll need to:
 * Search for queries using it's keywords/name/tags/whatever
 * Show all users queries
 
-Resources:
-* Users
-* Queries  
-status  
-results  
-informations
+Resources(also mongo collections):
+* Queries: {query_id, owner_id, query_content, processed_content, crawling_interval, accuracy_cap, status}
+* Results: {result_id, query_id, ...}
 
 Crawler API:
 
@@ -38,33 +35,27 @@ Returns all existing queries from database in as a JSON array of objects. Return
 
     query_id: id of the query
     query_content : content posted by user
-    processed_query : if already processed by openNLP, then this field contained processed contents
+    processed_content : if already processed by openNLP, then this field contained processed contents  
+    crawling_interval: sets minimal interval between scanning through all urls once more(equal to running whole scrapy job once more?), seconds  
+    accuracy_cap: sets minimal accuracy to be met to qualify website to be stored in database.  
     status : running|finished|interrupted
 
 
-* GET /queries/{user_id}[?status={running|finished|interrupted}  
+* GET /queries/owner_id={owner_id}[/status={running|finished|interrupted|ready}  
 
 Returns queries for given user id with optional filtering for its' state
 
 * GET /queries/{query_id}
 
-Returns status and result of a query in form of json containing fields:  
-
-    status: running|stopped|interrupted  
-    results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
+Returns status and result of a query in form of json containing all query fields:  
 
 * POST /queries
   
-Accepts json with fields:
-
-    user_id - id of owner of user performing this query
-    query_content - exact query string given by user   
-    crawling_interval - sets minimal interval between scanning through all urls once more(equal to running whole scrapy job once more?), seconds 
-    accuracy_cap - sets minimal accuracy to be met to qualify website to be stored in database.
+Accepts json with Query object fields.  
 
 Returns json:
 
-    query_id : newly submitted query's id
+    query_id : newly submitted query's id - also id in mongo collection.
 
 * PUT /queries/{query_id}  
 Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results. All in json. Should not be cared about for now.
