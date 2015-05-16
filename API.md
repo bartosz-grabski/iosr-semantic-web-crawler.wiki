@@ -46,14 +46,14 @@ Returns all existing queries from database in as a JSON array of objects. Return
 
 Returns queries for given user id with optional filtering for its' state
 
-* GET /query/{query_id}
+* GET /queries/{query_id}
 
 Returns status and result of a query in form of json containing fields:  
 
     status: running|stopped|interrupted  
     results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
 
-* PUT /query
+* PUT /queries
   
 Accepts json with fields:
 
