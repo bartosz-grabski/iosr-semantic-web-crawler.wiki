@@ -30,11 +30,9 @@ status
 results  
 informations
 
-API:
-* GET /users  
-Returns all users existing in database.
-* GET /users/{user_id}  
-Returns users object details in json.
+Crawler API:
+
+
 * GET /queries  
 
 Returns all existing queries from database in as a JSON array of objects. Returned objects contain:
