@@ -53,7 +53,7 @@ Returns status and result of a query in form of json containing fields:
     status: running|stopped|interrupted  
     results: [{url, accuracy_meter, crawl_timestamp}] - collection of (paginated in future)matching urls with details  
 
-* PUT /queries/{user_id}
+* PUT /query
   
 Accepts json with fields:
 
