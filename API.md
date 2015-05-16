@@ -59,7 +59,7 @@ Accepts json with fields:
 
     user_id - id of owner of user performing this query
     query_content - exact query string given by user   
-    crawling_interval - sets minimal interval between scanning through all urls once more(equal to running whole scrapy job once more?)  
+    crawling_interval - sets minimal interval between scanning through all urls once more(equal to running whole scrapy job once more?), seconds 
     accuracy_cap - sets minimal accuracy to be met to qualify website to be stored in database.
 
 Returns json:
