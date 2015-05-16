@@ -57,6 +57,7 @@ Returns status and result of a query in form of json containing fields:
   
 Accepts json with fields:
 
+    user_id - id of owner of user performing this query
     query_content - exact query string given by user   
     crawling_interval - sets minimal interval between scanning through all urls once more(equal to running whole scrapy job once more?)  
     accuracy_cap - sets minimal accuracy to be met to qualify website to be stored in database.
