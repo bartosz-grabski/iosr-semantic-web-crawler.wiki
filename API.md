@@ -59,3 +59,6 @@ Returns json:
 
 * PUT /queries/{query_id}  
 Allow to modify existing query with: changing its' status, modifying url range to parse, cleaning results. All in json. Should not be cared about for now.
+
+* GET /results/{query_id}  
+Returns scrapy results from database, or if job is unfinished, returns a message with 202 code and query status
